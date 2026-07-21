@@ -12,7 +12,7 @@ def read_dx2cc(fn):
 
             # NOTE: one-to-one mapping was assumed originally
             # NOTE: dx to hcc mapping changes to one-to-many from V24
-            # This change will accomodate the mapping
+            # This change will accommodate the mapping
             #dx2cc = {x[0].strip(): "HCC"+x[1].strip() for x in reader}
             
             dx = x[0].strip()
